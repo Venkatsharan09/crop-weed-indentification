@@ -1,18 +1,29 @@
-# Crop-specific-weed-identification
-A web-based system for weed identification and control recommendation using CNN. Users upload weed images to receive classification, detailed characteristics, and crop-specific control methods. Currently supports cotton crops and offers multilingual support for better accessibility.
+# Crop-Specific Weed Identification System
 
-Weed Identification and Control System is an AI-powered web application that helps farmers identify weeds through image uploads and provides control methods based on weed type and crop context. Leveraging Convolutional Neural Networks (CNNs), the system classifies weed species from uploaded images and returns relevant details including morphological characteristics and scientifically validated control methods. It currently focuses on weeds affecting cotton crops and supports multiple Indian languages—English, Tamil, Telugu, Hindi, and Malayalam—to ensure accessibility for diverse users.
+## 📌 Project Overview
+This project identifies weeds specific to different crops using a Convolutional Neural Network (CNN) model. It helps farmers detect weeds early and take proper action.
 
-Key features include:
+## 🚀 Features
+- Upload crop image
+- Detect weed type
+- Display weed information
+- Suggest chemical products
+- Simple user interface
 
-Image-Based Weed Detection using a trained CNN model
+## 🛠 Tech Stack
+- Python
+- Flask
+- CNN (Deep Learning)
+- HTML, CSS
+- JSON
 
-Crop-Specific Control Methods (initially for cotton)
+## ⚙️ How It Works
+1. User uploads an image.
+2. CNN model predicts weed type.
+3. System fetches weed details from JSON.
+4. Displays information and suggestions.
 
-Morphological Details of detected weed species
-
-Multilingual Support for regional language accessibility
-
-User-Friendly Interface designed for rural and low-tech users
-
-The system avoids using a persistent database by operating dynamically on real-time user input and predictions. It’s developed using Python (Flask), HTML/CSS, and integrates machine learning frameworks such as TensorFlow/Keras for classification tasks. This tool serves as a scalable solution to support precision agriculture and educate farmers with minimal technical dependency.
+## 📂 Future Improvements
+- Add more weed datasets
+- Improve model accuracy
+- Deploy on cloud
